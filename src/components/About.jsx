@@ -22,7 +22,7 @@ export default function About() {
               efficient database design.
             </p>
             <p>
-              I've solved 650+ coding problems in Python and have hands-on experience with
+              I've solved 1000+ coding problems in Python and have hands-on experience with
               Git, GitHub, and Postman. I'm actively seeking an entry-level software engineering
               role to contribute to real-world solutions.
             </p>
